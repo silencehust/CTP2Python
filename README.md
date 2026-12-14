@@ -152,7 +152,7 @@ print(ctp.CThostFtdcMdApi.GetApiVersion())   # v6.7.13_MacOS_20260529 15:38:00
 
 | 依赖 | 说明 |
 |---|---|
-| Windows x64 | CTP 只有 64 位库 |
+| Windows  | CTP 只有 32/64 位库 |
 | Visual Studio 2019 / 2022 / 2026 | 需安装“使用 C++ 的桌面开发”。工具用 `vswhere` 枚举实例，**默认挑最新一个** |
 | SWIG 4.x | 如 `swigwin-4.5.1`，自动在 PATH、`%USERPROFILE%\Documents\swigwin-*` 查找 |
 | Python 3 x64 | 需自带 `libs\pythonXY.lib`（python.org 安装包自带） |
